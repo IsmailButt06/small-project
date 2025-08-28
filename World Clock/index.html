@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌍 World Clock</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌍 World Clock & Alarm ⏰</h1>
+    
+        <div class="clock-section">
+          <label for="timezone">Select Time Zone:</label>
+          <select id="timezone">
+            <option value="local">Local Time</option>
+            <option value="UTC">UTC</option>
+            <option value="America/New_York">New York</option>
+            <option value="Europe/London">London</option>
+            <option value="Asia/Dubai">Dubai</option>
+            <option value="Asia/Kolkata">India</option>
+            <option value="Asia/Tokyo">Tokyo</option>
+            <option value="Australia/Sydney">Sydney</option>
+          </select>
+    
+          <div class="clock" id="clock">--:--:--</div>
+        </div>
+    
+        <div class="alarm-section">
+          <h2>Set Alarm</h2>
+          <input type="time" id="alarmTime" />
+          <button onclick="setAlarm()">Set Alarm</button>
+          <button onclick="clearAlarm()">Clear Alarm</button>
+          <p id="alarmStatus">No alarm set.</p>
+        </div>
+      </div>
+    <script src="script.js"></script>
+</body>
+</html>
